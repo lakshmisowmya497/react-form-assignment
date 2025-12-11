@@ -1,38 +1,157 @@
-.App {
+/* ----------------------------------------------------
+   Modern Professional Form UI — Glassmorphic Design
+----------------------------------------------------- */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed, #ec4899);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Centering the form */
+.container {
+  max-width: 480px;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 20px;
+
+  /* Glass effect */
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.25);
+
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
   text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 700;
+  background: linear-gradient(to right, #1e3a8a, #6d28d9, #db2777);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Input box */
+.input-group {
+  margin-bottom: 22px;
+  position: relative;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #ffffff;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Input styling */
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+
+  transition: 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+input:focus {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.45);
+  box-shadow: 0px 0px 10px rgba(255,255,255,0.5);
+  outline: none;
+}
+
+/* Show Password Button */
+.toggle-btn {
+  position: absolute;
+  right: 12px;
+  top: 36px;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* Error text */
+.error-text {
+  color: #ffccd5;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background: linear-gradient(to right, #6d28d9, #7c3aed, #c026d3);
   color: white;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.2);
 }
 
-.App-link {
-  color: #61dafb;
+.submit-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.3);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.submit-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+  transform: none;
 }
+
+/* Success page box */
+pre {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  font-size: 14px;
+  white-space: pre-wrap;
+  box-shadow: inset 0px 0px 12px rgba(255, 255, 255, 0.2);
+}
+
+
